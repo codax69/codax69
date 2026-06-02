@@ -24,7 +24,7 @@
 const pritesh = {
   username:   "codax69",
   location:   "Valsad, Gujarat, India 🇮🇳",
-  role:       "Full Stack Developer & IoT Enthusiast",
+  role:       "Full Stack Developer ",
   learning:   ["Fullstack Development", "Web Apps", "IoT Systems","React Native"],
   interests:  ["Web Development", "Smart Systems", "Open Source"],
   contact:    "prit9265@gmail.com",
