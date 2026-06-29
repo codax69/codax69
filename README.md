@@ -1,20 +1,34 @@
-<h1 align="center">👋 Hey, I'm Pritesh Patel</h1>
-<h3 align="center">🚀 Full Stack Developer &nbsp;|&nbsp; 🔌 IoT Enthusiast &nbsp;|&nbsp; 🌱 Always Learning</h3>
+<div align="center">
 
-<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=6E40C9&height=120&section=header&text=Hey%20there!%20I'm%20Pritesh%20👋&fontSize=30&fontColor=ffffff&animation=fadeIn" />
+
+<h3>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=6E40C9&center=true&vCenter=true&width=435&lines=Full+Stack+Developer;IoT+Enthusiast;Always+Learning+%F0%9F%9A%80" alt="Typing SVG" />
+</h3>
+
+<p>
   <a href="https://github.com/codax69">
-    <img src="https://komarev.com/ghpvc/?username=codax69&label=Profile%20Views&color=6E40C9&style=flat-square" alt="profile views" />
+    <img src="https://komarev.com/ghpvc/?username=codax69&label=Profile+Views&color=6E40C9&style=flat-square" />
   </a>
   <a href="https://github.com/codax69?tab=followers">
     <img src="https://img.shields.io/github/followers/codax69?label=Followers&style=flat-square&color=6E40C9" />
   </a>
-  <a href="https://www.instagram.com/_prits_69/?hl=en">
-    <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat-square&logo=Instagram&logoColor=white" />
-  </a>
+  <img src="https://img.shields.io/badge/Open%20to%20Work-✅-brightgreen?style=flat-square" />
+</p>
+
+<p>
   <a href="mailto:prit9265@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.instagram.com/_prits_69/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="https://github.com/codax69">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
+
+</div>
 
 ---
 
@@ -24,8 +38,8 @@
 const pritesh = {
   username:   "codax69",
   location:   "Valsad, Gujarat, India 🇮🇳",
-  role:       "Full Stack Developer ",
-  learning:   ["Fullstack Development", "Web Apps", "IoT Systems","React Native"],
+  role:       "Full Stack Developer",
+  learning:   ["React Native", "Web Apps", "IoT Systems"],
   interests:  ["Web Development", "Smart Systems", "Open Source"],
   contact:    "prit9265@gmail.com",
   motto:      "Build. Break. Learn. Repeat. 🔁"
@@ -57,82 +71,82 @@ const pritesh = {
 
 ## 📌 Featured Projects
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3 align="center">🥦 VegBazar</h3>
-      <p align="center">
-        <a href="https://github.com/codax69/VegBazar">
-          <img src="https://img.shields.io/badge/View%20Repo-6E40C9?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </p>
-      <p>An online vegetable marketplace — connecting local farmers and buyers with a clean, intuitive web interface.</p>
-      <p><strong>Tech:</strong> JavaScript, HTML, CSS</p>
-    </td>
-    <td width="50%">
-      <h3 align="center">🌾 SASIOT</h3>
-      <p align="center">
-        <a href="https://github.com/codax69/SASIOT-Smart-Agricultural-System-Powered-by-IoT-">
-          <img src="https://img.shields.io/badge/View%20Repo-6E40C9?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </p>
-      <p>Smart Agricultural System using ESP32, Blynk & Firebase. Monitors soil, temperature, rain, air quality and automates irrigation.</p>
-      <p><strong>Tech:</strong> C++, ESP32, Firebase, Blynk</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center">💼 Portfolio</h3>
-      <p align="center">
-        <a href="https://github.com/codax69/portfolio">
-          <img src="https://img.shields.io/badge/View%20Repo-6E40C9?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </p>
-      <p>Personal developer portfolio showcasing projects, skills, and experience.</p>
-      <p><strong>Tech:</strong> JavaScript, React</p>
-    </td>
-    <td width="50%">
-      <h3 align="center">🎬 Ochi Clone</h3>
-      <p align="center">
-        <a href="https://github.com/codax69/ochi-clone">
-          <img src="https://img.shields.io/badge/View%20Repo-6E40C9?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </p>
-      <p>A pixel-perfect clone of the Ochi design agency website, focusing on smooth animations and modern UI.</p>
-      <p><strong>Tech:</strong> JavaScript, React</p>
-    </td>
-  </tr>
-</table>
+<div align="center">
+
+| Project | Description | Tech |
+|--------|-------------|------|
+| 🥦 **[VegBazar](https://github.com/codax69/VegBazar)** | Online vegetable marketplace connecting local farmers and buyers with a clean, intuitive interface | `JavaScript` `HTML` `CSS` |
+| 🌾 **[SASIOT](https://github.com/codax69/SASIOT-Smart-Agricultural-System-Powered-by-IoT-)** | Smart Agricultural System — monitors soil, temperature, rain & automates irrigation via ESP32 + Firebase | `C++` `ESP32` `Firebase` `Blynk` |
+| 💼 **[Portfolio](https://github.com/codax69/portfolio)** | Personal developer portfolio showcasing projects, skills, and experience | `React` `JavaScript` |
+| 🎬 **[Ochi Clone](https://github.com/codax69/ochi-clone)** | Pixel-perfect clone of the Ochi design agency website with smooth animations and modern UI | `React` `JavaScript` |
+
+</div>
 
 ---
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=codax69&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=codax69&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=codax69&theme=tokyonight&hide_border=true" />
-</p>
+<img src="https://github-readme-stats.vercel.app/api?username=codax69&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" height="170" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=codax69&layout=compact&theme=tokyonight&hide_border=true" height="170" />
+
+</div>
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=codax69&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=codax69&theme=onestar&no-frame=true&column=6&margin-w=8" />
+
+</div>
+
+---
+
+## 📈 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=codax69&theme=tokyo-night&hide_border=true&area=true" />
+
+</div>
 
 ---
 
 ## 🤝 Let's Connect
 
-<p align="center">
-  <a href="mailto:prit9265@gmail.com">
-    <img src="https://img.shields.io/badge/Email%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.instagram.com/_prits_69/?hl=en">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="https://github.com/codax69">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=6E40C9&height=80&section=footer" />
-</p>
+💬 I'm always open to interesting conversations, collaborations, and new opportunities.
+
+<br/>
+
+<a href="mailto:prit9265@gmail.com">
+  <img src="https://img.shields.io/badge/Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://www.instagram.com/_prits_69/">
+  <img src="https://img.shields.io/badge/Follow%20Me-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+<a href="https://github.com/codax69">
+  <img src="https://img.shields.io/badge/Star%20My%20Work-100000?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+*"The best way to learn is to build things that break."* 🔧
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=6E40C9&height=80&section=footer" />
+
+</div>
